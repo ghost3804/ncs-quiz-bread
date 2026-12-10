@@ -1,0 +1,92 @@
+[
+ {
+  "code": "2102010208_23v5",
+  "name": "빵류제품 품질관리",
+  "course": "제빵산업기사",
+  "hours": 30,
+  "file": "2102010208_23v5.json",
+  "count": 44,
+  "status": "검수 전 초안"
+ },
+ {
+  "code": "2102010209_18v4",
+  "name": "빵류제품 위생안전관리",
+  "course": "제빵산업기사",
+  "hours": 30,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "2102010210_18v4",
+  "name": "빵류제품 재료구매관리",
+  "course": "제빵산업기사",
+  "hours": 30,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "2102010211_23v5",
+  "name": "매장관리",
+  "course": "제빵산업기사",
+  "hours": 30,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "2102010214_23v5",
+  "name": "빵류제품 스트레이트 반죽",
+  "course": "제빵산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "2102010217_23v2",
+  "name": "페이스트리 만들기",
+  "course": "제빵산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "2102010218_23v2",
+  "name": "조리빵 만들기",
+  "course": "제빵산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "2102010221_23v1",
+  "name": "식빵류 만들기",
+  "course": "제빵산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "2102010222_23v1",
+  "name": "단과자빵류 만들기",
+  "course": "제빵산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "2102010223_23v1",
+  "name": "하드계열빵류 만들기",
+  "course": "제빵산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ }
+]
